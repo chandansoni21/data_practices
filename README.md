@@ -1,6 +1,6 @@
 # Data Task
 
-As a **Data Engineer** at **Stacknexus**, you will be actively involved in integrating data from various sources (Kafka, Redshift, SQL, excel/csv files) to our datalake through different tools.
+As a **Data Engineer** at **Meridian**, you will be actively involved in integrating data from various sources (Kafka, Redshift, SQL, excel/csv files) to our datalake through different tools.
 
 Here is one sample task that we will be working on at the data practices team. We would need you to work on the task mentioned below for the next 7 days (Starting from the date of receipt of this email) and present the results to us during your final round of interview.
 
